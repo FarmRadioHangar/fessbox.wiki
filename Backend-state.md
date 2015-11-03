@@ -4,7 +4,7 @@
     [channel_id]: {
       level      : Number (0-100),
       direction  : 'incoming' | 'outgoing',
-      mode       : 'master' | 'ivr' | 'on_hold' | 'ringing' | 'defunct' | extension_number,
+      mode       : 'master' | 'ivr' | 'on_hold' | 'ringing' | 'defunct' | 'free' | extension_number,
       muted      : false | true,
       contact    : {
         number   : String,

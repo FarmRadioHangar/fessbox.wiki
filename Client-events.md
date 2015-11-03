@@ -61,3 +61,22 @@ Number
     }
 }
 ```
+* hostRecording
+```javascript
+{
+    [host_id]: false | true
+}
+```
+* hostMode
+```javascript
+{
+    [host_id]: 'master' | channel_id | null
+}
+```
+* hostWhisper
+```javascript
+{
+    [host_id]: channel_id
+}
+```
+note: host can whisper to a channel only if both are in 'master' mode

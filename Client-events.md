@@ -24,6 +24,15 @@ notes:
     [channel_id]: Number (1-100)
 }
 ```
+* channelCallNumber
+```javascript
+{
+    [channel_id]: {
+        number: Number,
+        mode: 'master' | 'ivr' | 'on_hold' | host_id
+    }
+}
+```
 * masterMuted
 ```javascript
 false | true
@@ -50,15 +59,6 @@ Number
     type: "sms",
     contact: String,
     content: String
-}
-```
-* callNumber
-```javascript
-{
-    [channel_id]: {
-        number: Number,
-        mode: 'master' | 'ivr' | 'on_hold' | host_id
-    }
 }
 ```
 * hostRecording

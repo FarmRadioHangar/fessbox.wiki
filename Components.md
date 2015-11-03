@@ -6,6 +6,7 @@ Components and their states:
 
 
 ###Channel Mode A) Live call
+####Modes: 'ivr' | 'master' | 'on_hold' | host_id
 **Indications:**
 * duration
 * contact phone number
@@ -37,4 +38,3 @@ Components and their states:
 * put on hold
 
  
-

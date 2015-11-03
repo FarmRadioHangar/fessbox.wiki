@@ -1,4 +1,4 @@
-# Mixer events
+## Mixer events
 
 * channelMuted
 ```javascript
@@ -75,9 +75,9 @@ Number
 ```
 note: host can whisper to a channel only if both are in 'master' mode
 
-# Contact events
+## Address-book events
 
-# Message events
+## Message events
 
 * messageSend
 ```javascript

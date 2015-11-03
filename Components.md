@@ -4,7 +4,8 @@ Components and their states:
 
 ##1. Channel component
 
-### Live call
+
+###Channel Mode A) Live call
 **Indications:**
 * duration
 * contact phone number

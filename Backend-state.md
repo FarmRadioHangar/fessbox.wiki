@@ -6,6 +6,7 @@
       direction  : 'incoming' | 'outgoing',
       mode       : 'master' | 'ivr' | 'on_hold' | 'ringing' | 'defunct' | 'free' | host_id,
       muted      : false | true,
+      duration   : Number,
       contact    : {
         number   : String,
         name     : String,

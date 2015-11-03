@@ -1,3 +1,9 @@
 * channelMuted
 * channelMode
-* chennelRecording
+* channelRecording
+* channelVolume
+* masterMuted
+* masterVolume
+* masterRecording
+* masterOnAir
+* masterDelay

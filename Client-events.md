@@ -7,9 +7,11 @@
 * channelMode
 ```javascript
 {
-    [channel_id]: 'master' | 'ivr' | 'on_hold' | 'ringing' | 'defunct' | 'free' | host_id
+    [channel_id]: 'master' | 'ivr' | 'on_hold' | 'free' | host_id
 }
 ```
+notes:
+'free' means that host initiated channel hangup
 * channelRecording
 ```javascript
 {
@@ -48,5 +50,14 @@ Number
     type: "sms",
     contact: String,
     content: String
+}
+```
+* callNumber
+```javascript
+{
+    [channel_id]: {
+        number: Number,
+        mode: 'master' | 'ivr' | 'on_hold' | host_id
+    }
 }
 ```

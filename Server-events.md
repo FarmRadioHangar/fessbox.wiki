@@ -1,15 +1,26 @@
 * channelUpdate
 ```javascript
 {
-  [channel_id]: {}
+    [channel_id]: {} // as defined in Backend state
 }
 ```
 * channelVolumeChange
 
 ```javascript
 {
-  [channel_id]: Number (0-100)
+    [channel_id]: Number (0-100)
 }
 ```
 * masterUpdate
+```javascript
+{
+    level     : Number (0-100),
+    on_air    : false | true,
+    recording : false | true,
+    delay     : Number
+}
+```
 * masterVolumeChange
+```javascript
+Number (1-100)
+```

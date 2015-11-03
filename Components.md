@@ -16,7 +16,7 @@ Components and their states:
 * Send to Voicemail
 * Edit contact
 
-** Toggle buttons:**
+**Toggle buttons:**
 * put on hold
 
 

@@ -1,3 +1,5 @@
+# Mixer events
+
 * channelMuted
 ```javascript
 {
@@ -53,14 +55,6 @@ false | true
 ```javascript
 Number
 ```
-* messageSend
-```javascript
-{
-    type: "sms",
-    contact: String,
-    content: String
-}
-```
 * hostRecording
 ```javascript
 {
@@ -80,3 +74,16 @@ Number
 }
 ```
 note: host can whisper to a channel only if both are in 'master' mode
+
+# Contact events
+
+# Message events
+
+* messageSend
+```javascript
+{
+    type: "sms",
+    contact: String,
+    content: String
+}
+```

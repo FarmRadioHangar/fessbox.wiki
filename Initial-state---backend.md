@@ -2,12 +2,17 @@
 {
   channels: {
     [id]: {
-      level     : Number (0-100),
-      xxxx      : 'defunct' | 'incoming' | 'outgoing' | 'free',
-      mode      : 'master' | 'ivr' | 'on_hold' | 'host' | extension_number | 'ringing',
-      muted     : false | true,
-      contact   : {},
-      recording : true
+      level      : Number (0-100),
+      direction  : 'incoming' | 'outgoing',
+      mode       : 'master' | 'ivr' | 'on_hold' | 'ringing' | 'defunct' | extension_number,
+      muted      : false | true,
+      contact    : {
+        number   : String,
+        name     : String,
+        location : {},
+        notes    : {}
+      },
+      recording  : true
     }
   },
   master: {},

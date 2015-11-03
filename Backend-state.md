@@ -24,8 +24,8 @@
   hosts: {
     [host_id]: {
       recording : false | true,
-       mode     : 'master' | channel_id | null,
-       whisper  : channel_id | null
+      mode      : 'master' | channel_id | null,
+      whisper   : channel_id | null
     }
   }
 }

@@ -7,3 +7,11 @@
 * masterRecording
 * masterOnAir
 * masterDelay
+* messageSend
+```javascript
+{
+    type: "sms",
+    contact: String,
+    content: String
+}
+```

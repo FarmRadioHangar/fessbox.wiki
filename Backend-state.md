@@ -8,6 +8,7 @@
       mode       : 'master' | 'ivr' | 'on_hold' | 'ringing' | 'defunct' | 'free' | host_id,
       muted      : false | true,
       duration   : Number,
+      autoanswer : false | true,
       contact    : {
         number   : String,
         name     : String,
@@ -26,7 +27,7 @@
   hosts: {
     [host_id]: {
       recording : false | true,
-      mode      : 'master' | channel_id | 'free' | null,
+      mode      : 'master' | channel_id | 'free',
       conn      : 'reachable' | 'lagged' | 'unreachable'
       whisper   : channel_id | null
     }

@@ -1,3 +1,5 @@
+Events sent from client on GUI action
+
 ## Mixer events
 
 * channelMuted
@@ -83,7 +85,7 @@ note: host can whisper to a channel only if both are in 'master' mode
 ```javascript
 {
     type: "sms",
-    contact: String,
+    contact_id: String,
     content: String
 }
 ```

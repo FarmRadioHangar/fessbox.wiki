@@ -24,3 +24,9 @@
 ```javascript
 Number (1-100)
 ```
+* hostUpdate
+```javascript
+{
+    [host_id]: {} // as defined in Backend state
+}
+```

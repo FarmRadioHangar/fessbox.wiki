@@ -85,7 +85,7 @@ note: host can whisper to a channel only if both are in 'master' mode
 ```javascript
 {
     type: "sms",
-    contact_id: String,
+    contact_id: String, // in case of sms, this is the mobile number
     content: String
 }
 ```

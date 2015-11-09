@@ -1,7 +1,7 @@
 * channelUpdate
 ```javascript
 {
-    [channel_id]: {} // as defined in Backend state
+    [channel_id]: {} // as defined in Backend state; if null - delete
 }
 ```
 * channelVolumeChange
@@ -27,6 +27,6 @@ Number (1-100)
 * hostUpdate
 ```javascript
 {
-    [host_id]: {} // as defined in Backend state
+    [host_id]: {} // as defined in Backend state; if null - delete
 }
 ```

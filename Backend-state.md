@@ -2,6 +2,7 @@
 {
   channels: {
     [channel_id]: {
+      type       : 'dongle' | 'sip' | 'iax', // not important for now
       level      : Number (0-100),
       direction  : 'incoming' | 'outgoing',
       number     : String,

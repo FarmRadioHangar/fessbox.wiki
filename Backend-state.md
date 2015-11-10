@@ -8,7 +8,7 @@
       mode       : 'master' | 'ivr' | 'on_hold' | 'ringing' | 'defunct' | 'free' | host_id,
       muted      : false | true,
       duration   : Number,
-      autoanswer : false | true,
+      autoanswer : null | 'master' | 'ivr' | 'on_hold' | host_id,
       contact    : {
         number   : String,
         name     : String,

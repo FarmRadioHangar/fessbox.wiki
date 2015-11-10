@@ -16,6 +16,12 @@ Events sent from client on GUI action
 ```
 notes:
 'free' means that host initiated channel hangup
+* channelAutoAnswer
+```javascript
+{
+    [channel_id]: 'master' | 'ivr' | 'on_hold' | host_id | null
+}
+```
 * channelRecording
 ```javascript
 {

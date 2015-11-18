@@ -28,6 +28,8 @@
   hosts: {
     [host_id]: {
       recording : false | true,
+      level     : Number (0-100),
+      muted     : false | true,
       mode      : 'master' | channel_id | 'free',
       conn      : 'reachable' | 'lagged' | 'unreachable'
       whisper   : channel_id | null

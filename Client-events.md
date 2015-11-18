@@ -63,7 +63,25 @@ false | true
 ```javascript
 Number
 ```
+* hostInputLevel
+```javascript
+{
+    [host_id]: Number (1-100)
+}
+```
+* hostOutputLevel
+```javascript
+{
+    [host_id]: Number (1-100)
+}
+```
 * hostRecording
+```javascript
+{
+    [host_id]: false | true
+}
+```
+* hostMuted
 ```javascript
 {
     [host_id]: false | true

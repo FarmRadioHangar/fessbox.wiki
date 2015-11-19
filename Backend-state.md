@@ -30,7 +30,8 @@
       recording : false | true,
       level_in  : Number (0-100),
       level_out : Number (0-100),
-      muted     : false | true,
+      muted_in  : false | true,
+      muted_out : false | true,
       mode      : 'master' | channel_id | 'free',
       conn      : 'reachable' | 'lagged' | 'unreachable'
       whisper   : channel_id | null

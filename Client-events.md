@@ -63,16 +63,13 @@ false | true
 ```javascript
 Number
 ```
-* hostInputLevel
+* hostVolume
 ```javascript
 {
-    [host_id]: Number (1-100)
-}
-```
-* hostOutputLevel
-```javascript
-{
-    [host_id]: Number (1-100)
+    [host_id]: {
+        direction: 'in' | 'out' | 'both',
+        level: Number (1-100)
+    }
 }
 ```
 * hostRecording

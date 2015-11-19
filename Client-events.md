@@ -78,16 +78,13 @@ Number
     [host_id]: false | true
 }
 ```
-* hostInputMuted
+* hostMuted
 ```javascript
 {
-    [host_id]: false | true
-}
-```
-* hostOutputMuted
-```javascript
-{
-    [host_id]: false | true
+    [host_id]: {
+        direction: 'in' | 'out' | 'both',
+        muted: false | true
+    } 
 }
 ```
 * hostMode

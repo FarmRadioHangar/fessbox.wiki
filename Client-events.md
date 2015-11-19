@@ -81,7 +81,13 @@ Number
     [host_id]: false | true
 }
 ```
-* hostMuted
+* hostInputMuted
+```javascript
+{
+    [host_id]: false | true
+}
+```
+* hostOutputMuted
 ```javascript
 {
     [host_id]: false | true

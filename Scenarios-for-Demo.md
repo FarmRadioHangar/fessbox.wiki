@@ -1,7 +1,8 @@
 1. Receive single call
 
 * Host and Caller both wearing horseheads and speak horse language
-* Caller A should call on dongle A
+* Host announces on air the number to call the studio phone line
+* Caller A calls the studio line on dongle A
 * Host answers call in "host" mode
 * Host and Caller A talk briefly off air
 * Host edits the user inline and records their name and location

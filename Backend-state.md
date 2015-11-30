@@ -10,7 +10,7 @@
       mode       : 'master' | 'ivr' | 'on_hold' | 'ringing' | 'defunct' | 'free' | channel_id,
       muted      : false | true,
       duration   : Number,
-      autoanswer : null | 'master' | 'ivr' | 'on_hold' | host_id,
+      autoanswer : null | 'master' | 'ivr' | 'on_hold' | user_id,
       contact    : {
         number   : String,
         name     : String,

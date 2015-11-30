@@ -16,6 +16,7 @@
 {
     level     : Number (0-100),
     on_air    : false | true,
+    muted    : false | true,
     recording : false | true,
     delay     : Number
 }

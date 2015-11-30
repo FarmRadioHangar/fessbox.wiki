@@ -1,3 +1,4 @@
+* mixer
 ```javascript
 {
   channels: {
@@ -25,17 +26,18 @@
     recording : false | true,
     delay     : Number
   },
-  hosts: {
-    [host_id]: {
-      recording : false | true,
-      level_in  : Number (0-100),
-      level_out : Number (0-100),
-      muted_in  : false | true,
-      muted_out : false | true,
-      mode      : 'master' | channel_id | 'free',
-      conn      : 'reachable' | 'lagged' | 'unreachable'
-      whisper   : channel_id | null
-    }
-  }
+  hosts: [channel_id],
+  operators: [channel_id]
 }
+```
+* users
+```javascript
+{
+    [user_id]: {
+      level  : Number (0-100),
+      muted : false | true,
+      whisper: String(channel_id)
+    }
+}
+
 ```

@@ -63,43 +63,25 @@ false | true
 ```javascript
 Number
 ```
-* hostVolume
+* userVolume
 ```javascript
 {
-    [host_id]: {
-        direction: 'in' | 'out' | 'both',
-        level: Number (1-100)
-    }
+    [user_id]: Number (1-100)
 }
 ```
-* hostRecording
+* userMuted
 ```javascript
 {
-    [host_id]: false | true
+    [user_id]: false | true
 }
 ```
-* hostMuted
+* userWhisper
 ```javascript
 {
-    [host_id]: {
-        direction: 'in' | 'out' | 'both',
-        muted: false | true
-    } 
+    [user_id]: channel_id
 }
 ```
-* hostMode
-```javascript
-{
-    [host_id]: 'master' | channel_id | null
-}
-```
-* hostWhisper
-```javascript
-{
-    [host_id]: channel_id
-}
-```
-note: host can whisper to a channel only if both are in 'master' mode
+note: user can whisper to a channel only if both are in 'master' mode
 
 ## Address-book events
 

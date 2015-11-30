@@ -7,7 +7,7 @@
       level      : Number (0-100),
       direction  : 'incoming' | 'outgoing',
       number     : String,
-      mode       : 'master' | 'ivr' | 'on_hold' | 'ringing' | 'defunct' | 'free' | host_id,
+      mode       : 'master' | 'ivr' | 'on_hold' | 'ringing' | 'defunct' | 'free' | channel_id,
       muted      : false | true,
       duration   : Number,
       autoanswer : null | 'master' | 'ivr' | 'on_hold' | host_id,

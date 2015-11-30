@@ -41,3 +41,7 @@
 }
 
 ```
+* server_time
+```javascript
+Number (timestamp)
+```

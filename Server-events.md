@@ -24,9 +24,9 @@
 ```javascript
 Number (1-100)
 ```
-* hostUpdate
+* userUpdate
 ```javascript
 {
-    [host_id]: {} // as defined in Backend state; if null - delete
+    [user_id]: {} // as defined in Backend state; if null - delete
 }
 ```

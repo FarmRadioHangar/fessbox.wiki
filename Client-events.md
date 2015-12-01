@@ -4,9 +4,9 @@ Events sent from client on GUI action
 * channelProperty
 ```javascript
 {
-    name: 'muted' | 'mode' | 'recording',
-    channels: {
-        [channel_id]: value
+    [channel_id]: {
+        name: 'muted' | 'mode' | 'recording'
+        value: value
     }
 }
 ```

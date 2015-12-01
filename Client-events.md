@@ -1,7 +1,15 @@
 Events sent from client on GUI action
 
 ## Mixer events
-
+* channelProperty
+```javascript
+{
+    name: 'muted' | 'mode' | 'recording',
+    channels: {
+        [channel_id]: value
+    }
+}
+```
 * channelMuted
 ```javascript
 {

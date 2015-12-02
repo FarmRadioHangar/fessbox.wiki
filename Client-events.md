@@ -50,7 +50,7 @@ notes:
     }
 }
 ```
-* channelCallNumber
+* channelCallNumber (see callNumber)
 ```javascript
 {
     [channel_id]: {
@@ -105,9 +105,21 @@ Number
 }
 ```
 note: user can whisper to a channel only if both are in 'master' mode
+* callNumber
+```javascript
+{
+        number: Number,
+        mode: 'master' | 'ivr' | 'on_hold' | channel_id,
+        channel_id: channel_id | null
+}
+```
+note: if channel_id is null, the system chooses automatically how to originate the call
 
 ## Address-book events
-
+*addrBookSuggestions
+```javascript
+String
+```
 ## Message events
 
 * messageSend

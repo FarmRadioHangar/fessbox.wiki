@@ -31,3 +31,10 @@ Number (1-100)
     [user_id]: {} // as defined in Backend state; if null - delete
 }
 ```
+* channelContactInfo
+```javascript
+{
+    [channel_id]: {
+        [property] : value
+    }
+}

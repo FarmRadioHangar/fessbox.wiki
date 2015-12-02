@@ -5,7 +5,7 @@ Events sent from client on GUI action
 ```javascript
 {
     [channel_id]: {
-        name: 'muted' | 'mode' | 'recording'
+        name: 'muted' | 'mode' | 'recording' | 'level' | 'autoanswer'
         value: value
     }
 }
@@ -19,7 +19,7 @@ Events sent from client on GUI action
 * channelMode
 ```javascript
 {
-    [channel_id]: 'master' | 'ivr' | 'on_hold' | 'free' | host_id
+    [channel_id]: 'master' | 'ivr' | 'on_hold' | 'free' | user_id
 }
 ```
 notes:
@@ -27,7 +27,7 @@ notes:
 * channelAutoAnswer
 ```javascript
 {
-    [channel_id]: 'master' | 'ivr' | 'on_hold' | host_id | null
+    [channel_id]: 'master' | 'ivr' | 'on_hold' | user_id | null
 }
 ```
 * channelRecording
@@ -49,6 +49,13 @@ notes:
         number: Number,
         mode: 'master' | 'ivr' | 'on_hold' | host_id
     }
+}
+```
+* masterProperty
+```javascript
+{
+    name: 'muted' | 'on_air' | 'recording' | 'level' | 'delay'
+    value: value
 }
 ```
 * masterMuted

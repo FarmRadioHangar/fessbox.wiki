@@ -116,7 +116,7 @@ note: user can whisper to a channel only if both are in 'master' mode
 note: if channel_id is null, the system chooses automatically how to originate the call
 
 ## Address-book events
-*addrBookSuggestions
+* addrBookSuggestions
 ```javascript
 String
 ```

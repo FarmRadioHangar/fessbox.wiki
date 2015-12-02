@@ -42,6 +42,14 @@ notes:
     [channel_id]: Number (1-100)
 }
 ```
+* channelContactInfo
+```javascript
+{
+    [channel_id]: {
+        [property] : value
+    }
+}
+```
 * channelCallNumber
 ```javascript
 {

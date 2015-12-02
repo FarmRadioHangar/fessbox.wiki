@@ -9,7 +9,7 @@
       number     : String,
       mode       : 'master' | 'ivr' | 'on_hold' | 'ringing' | 'defunct' | 'free' | channel_id,
       muted      : false | true,
-      duration   : Number,
+      timestamp   : Number,
       autoanswer : null | 'master' | 'ivr' | 'on_hold' | user_id,
       contact    : {
         number   : String,
@@ -23,6 +23,7 @@
   master: {
     level     : Number (0-100),
     muted     : false | true,
+    on_air    : false | true,
     recording : false | true,
     delay     : Number
   },

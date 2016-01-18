@@ -43,9 +43,11 @@ Number (1-100)
 * inboxUpdate
 ```javascript
 {
-    type: 'sms' | 'voice_mail' | 'recording',
-    timestamp: Number,
-    source: tel. number | contact info | user_id | master, 
-    content: text | url
+    [message_id]: {
+        type: 'sms' | 'voice_mail' | 'recording',
+        timestamp: Number,
+        source: tel. number | contact info | user_id | master, 
+        content: text | url
+    }
 }
 ```

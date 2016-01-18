@@ -46,10 +46,11 @@
 ```javascript
 {
     [message_id]: {
-        type: 'sms' | 'voice_mail' | 'recording',
+        type: 'sms_in' | 'sms_out' | 'voice_mail' | 'recording',
         timestamp: Number,
         source: tel. number | contact info | user_id | master, 
-        content: text | url
+        content: text | url,
+        reply_to: message_id | null
     }
 }
 ```

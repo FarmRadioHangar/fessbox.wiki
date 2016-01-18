@@ -42,6 +42,17 @@
 }
 
 ```
+* inbox
+```javascript
+{
+    [message_id]: {
+        type: 'sms' | 'voice_mail' | 'recording',
+        timestamp: Number,
+        source: tel. number | contact info | user_id | master, 
+        content: text | url
+    }
+}
+```
 * server_time
 ```javascript
 Number (timestamp)

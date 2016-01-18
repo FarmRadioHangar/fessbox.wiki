@@ -137,7 +137,13 @@ String
     [message_id]: null
 }
 ```
-* messageTags
+* messageTagsAdd
+```javascript
+{
+    [message_id]: [String]
+}
+```
+* messageTagsRemove
 ```javascript
 {
     [message_id]: [String]
@@ -146,7 +152,7 @@ String
 * inboxFetch
 ```javascript
 {
-    filter: ???,
+    filter: [String], // by tags
     after_id: message_id | null,
     count: Number
 }

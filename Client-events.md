@@ -137,10 +137,16 @@ String
     [message_id]: null
 }
 ```
+* messageTags
+```javascript
+{
+    [message_id]: [String]
+}
+```
 * inboxFetch
 ```javascript
 {
-    type: ???,
+    filter: ???,
     after_id: message_id | null,
     count: Number
 }

@@ -43,7 +43,7 @@ Number (1-100)
 * inboxUpdate
 ```javascript
 {
-    [message_id]: {
+    [message_id]: { // if object is null, delete the message_id
         type: 'sms' | 'voice_mail' | 'recording',
         timestamp: Number,
         source: tel. number | contact info | user_id | master, 

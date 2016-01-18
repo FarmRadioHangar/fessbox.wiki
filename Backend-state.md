@@ -50,6 +50,7 @@
         timestamp: Number,
         source: tel. number | contact info | user_id | master, 
         content: text | url,
+        tags: [String],
         reply_to: message_id | null
     }
 }

@@ -125,8 +125,23 @@ String
 * messageSend
 ```javascript
 {
-    type: "sms",
+    type: "sms_out",
     contact_id: String, // in case of sms, this is the mobile number
-    content: String
+    content: String,
+    reply_to: message_id | null
+}
+```
+* messageDelete
+```javascript
+{
+    [message_id]: null
+}
+```
+* inboxFetch
+```javascript
+{
+    type: ???,
+    after_id: message_id | null,
+    count: Number
 }
 ```

@@ -1,0 +1,25 @@
+Example translation object
+
+```
+    'Incoming call'       : 'Inkommande samtal',
+    'Incoming SMS'        : 'Inkommande SMS',
+    'Outgoing SMS'        : 'Utgående SMS',
+    'Inbox'               : 'Inkorg',
+    'Type'                : 'Typ',
+    'Time'                : 'Tidpunkt',
+    'Sender'              : 'Avsändare',
+    'Content'             : 'Innehåll',
+    'Free line'           : 'Tillgänglig linje',
+    'Host'                : 'Värd',
+    'Master'              : 'Master',
+    'On hold'             : 'Parkera',
+    'IVR'                 : 'Röstbrevlåda',
+    'Defunct'             : 'Ur funktion',
+    'Edit caller'         : 'Personinformation',
+    'Hang up'             : 'Avsluta samtal',
+    'Edit caller details' : 'Uppdatera personinformation',
+    'Name'                : 'Namn',
+    'Location'            : 'Plats',
+    'Save'                : 'Spara',
+    'Cancel'              : 'Avbryt',
+```

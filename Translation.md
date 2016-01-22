@@ -1,4 +1,4 @@
-Example translation object
+Translation fields
 
 ```
     'Incoming call'       : 'Inkommande samtal',

@@ -11,7 +11,7 @@ Translation fields used in frontend application.
     'Content'             : 'Innehåll',
     'Free line'           : 'Tillgänglig linje',
     'Host'                : 'Värd',
-    'Master'              : 'Master',
+    'Master'              : 'Huvudkanal',
     'On hold'             : 'Parkera',
     'IVR'                 : 'Röstbrevlåda',
     'Defunct'             : 'Ur funktion',

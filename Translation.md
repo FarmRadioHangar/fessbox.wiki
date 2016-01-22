@@ -1,4 +1,4 @@
-Translation fields
+Translation fields used in frontend application.
 
 ```
     'Incoming call'       : 'Inkommande samtal',

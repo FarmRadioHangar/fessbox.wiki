@@ -5,7 +5,7 @@
     [channel_id]: {
       type       : 'dongle' | 'sip' | 'iax', // not important for now
       level      : Number (0-100),
-      direction  : 'incoming' | 'outgoing',
+      direction  : null | 'incoming' | 'outgoing' | 'operator',
       number     : String,
       mode       : 'master' | 'ivr' | 'on_hold' | 'ring' | 'defunct' | 'free' | channel_id,
       muted      : false | true,
@@ -32,7 +32,7 @@
     level     : Number (0-100),
     muted     : true | false
   },
-  operators: [channel_id]
+  operators: [channel_id] // obsolete, use 'direction' property of channel. 
 }
 ```
 * users

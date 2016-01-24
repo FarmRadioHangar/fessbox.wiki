@@ -17,7 +17,7 @@
         location : {},
         notes    : {}
       },
-      recording  : true
+      recording  : false | true
     }
   },
   master: {
@@ -27,7 +27,11 @@
     recording : false | true,
     delay     : Number
   },
-  hosts: [channel_id],
+  //hosts: [channel_id],
+  host: { // null if there is no line_in connected
+    level     : Number (0-100),
+    muted     : true | false
+  },
   operators: [channel_id]
 }
 ```
@@ -37,6 +41,7 @@
     [user_id]: {
       level  : Number (0-100),
       muted : false | true,
+      recording : false | true,
       whisper: String(channel_id)
     }
 }

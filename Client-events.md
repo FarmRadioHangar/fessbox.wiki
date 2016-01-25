@@ -92,10 +92,25 @@ Number
     [user_id]: Number (1-100)
 }
 ```
+* userProperty
+```javascript
+{
+    [user_id]: {
+        name: 'muted' | 'mode' | 'level' | 'recording',
+        value: value
+    }
+}
+```
 * userMuted
 ```javascript
 {
     [user_id]: false | true
+}
+```
+* userMode
+```javascript
+{
+    [user_id]: 'free' | 'master' | channel_id
 }
 ```
 * userWhisper
@@ -105,6 +120,16 @@ Number
 }
 ```
 note: user can whisper to a channel only if both are in 'master' mode
+
+```
+* hostVolume
+```javascript
+    Number (1-100)
+```
+* hostMuted
+```javascript
+    false | true
+```
 * callNumber
 ```javascript
 {

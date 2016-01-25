@@ -25,6 +25,18 @@
 ```javascript
 Number (1-100)
 ```
+* hostUpdate
+```javascript
+// as defined in Backend state; if null - delete
+{
+    level     : Number (0-100),
+    muted     : false | true,
+}
+```
+* hostVolumeChange
+```javascript
+Number (1-100)
+```
 * userUpdate
 ```javascript
 {

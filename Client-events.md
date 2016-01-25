@@ -121,7 +121,6 @@ Number
 ```
 note: user can whisper to a channel only if both are in 'master' mode
 
-```
 * hostVolume
 ```javascript
     Number (1-100)

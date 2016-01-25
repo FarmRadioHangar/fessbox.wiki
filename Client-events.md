@@ -96,7 +96,7 @@ Number
 ```javascript
 {
     [user_id]: {
-        name: 'muted' | 'mode' | 'level' | 'recording',
+        name: 'muted' | 'level' | 'recording',
         value: value
     }
 }
@@ -107,10 +107,10 @@ Number
     [user_id]: false | true
 }
 ```
-* userMode
+* userRecording
 ```javascript
 {
-    [user_id]: 'free' | 'master' | channel_id
+    [user_id]: false | true
 }
 ```
 * userWhisper

@@ -56,10 +56,12 @@ Number (1-100)
 ```javascript
 {
     [message_id]: { // if object is null, delete the message_id
-        type: 'sms' | 'voice_mail' | 'recording',
+        type: 'sms_in' | 'sms_out' | 'voice_mail' | 'recording',
         timestamp: Number,
+        tags: [String],
         source: tel. number | contact info | user_id | master, 
-        content: text | url
+        content: text | url,
+        reply_to: message_id | null
     }
 }
 ```

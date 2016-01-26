@@ -20,19 +20,15 @@
       recording  : false | true
     }
   },
-  master: {
+  master: { // null if there is no line_out connected
     level     : Number (0-100),
-    muted     : false | true,
-    on_air    : false | true,
-    recording : false | true,
-    delay     : Number
+    muted     : false | true
   },
-  //hosts: [channel_id],
   host: { // null if there is no line_in connected
     level     : Number (0-100),
-    muted     : true | false
+    muted     : false | true
   },
-  operators: [channel_id] // obsolete, use 'direction' property of channel. 
+  recording: false | true // should the conference be recorded
 }
 ```
 * users

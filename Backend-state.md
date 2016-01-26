@@ -6,7 +6,7 @@
       type       : 'dongle' | 'sip' | 'iax', // not important for now
       level      : Number (0-100),
       direction  : null | 'incoming' | 'outgoing' | 'operator',
-      number     : String,
+      label      : String,
       mode       : 'master' | 'ivr' | 'on_hold' | 'ring' | 'defunct' | 'free' | channel_id,
       muted      : false | true,
       timestamp  : Number,

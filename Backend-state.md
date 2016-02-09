@@ -17,7 +17,7 @@
         location : {},
         notes    : {}
       },
-      recording  : false | true
+      recording  : false | true // standalone incoming audio
     }
   },
   master: {
@@ -39,7 +39,7 @@
     [user_id]: {
       level  : Number (0-100),
       muted : false | true,
-      recording : false | true,
+      recording : false | true, // private conversations
       whisper: String(channel_id)
     }
 }

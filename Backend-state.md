@@ -20,15 +20,17 @@
       recording  : false | true
     }
   },
-  line_out: { // null if there is no line_out connected
-    level     : Number (0-100),
-    muted     : false | true
-  },
-  line_in: { // null if there is no line_in connected
-    level     : Number (0-100),
-    muted     : false | true
-  },
-  master_recording: false | true // should the conference be recorded
+  master: {
+    out: { // null if there is no line_out connected
+      level     : Number (0-100),
+      muted     : false | true
+    },
+    in: { // null if there is no line_in connected
+      level     : Number (0-100),
+      muted     : false | true
+    },
+    recording: false | true // should the conference be recorded
+  }
 }
 ```
 * users

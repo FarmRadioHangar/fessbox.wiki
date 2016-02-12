@@ -49,7 +49,7 @@
 ```javascript
 {
     [message_id]: {
-        type: 'sms_in' | 'sms_out' | 'voice_mail' | 'recording',
+        type: 'sms_in' | 'sms_out' | 'voice_mail' | 'recording' | 'internal',
         timestamp: Number,
         source: tel. number | contact info | user_id | master, 
         content: text | url,

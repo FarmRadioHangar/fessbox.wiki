@@ -149,10 +149,14 @@ String
 * messageSend
 ```javascript
 {
-    type: "sms_out",
-    contact_id: String, // in case of sms, this is the mobile number
-    content: String,
-    reply_to: message_id | null
+    [temp_id]: { // temp_id is used for referencing potential errors while sending
+        type: "sms_out",
+        //contact_id: String, // in case of sms, this is the mobile number
+        endpoint: String, // in case of sms, this is the mobile number
+        content: String,
+        channel_id: channel_id | null, // force sending via channel_id 
+        reply_to: message_id | null
+    }
 }
 ```
 * messageDelete

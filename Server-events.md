@@ -59,7 +59,8 @@ Number (1-100)
         type: 'sms_in' | 'sms_out' | 'voice_mail' | 'recording',
         timestamp: Number,
         tags: [String],
-        source: tel. number | contact info | user_id | master, 
+        // source: tel. number | contact info | user_id | master, // deprecated, use endpoint
+        endpoint: tel. number | contact info | user_id | master,
         content: text | url,
         reply_to: message_id | null
     }

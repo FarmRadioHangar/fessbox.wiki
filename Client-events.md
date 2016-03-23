@@ -133,7 +133,7 @@ note: user can whisper to a channel only if both are in 'master' mode
 ```javascript
 {
         number: Number,
-        mode: 'master' | 'ivr' | 'on_hold' | channel_id,
+        mode: 'master' | 'ivr' | 'on_hold' | user_id,
         channel_id: channel_id | null
 }
 ```

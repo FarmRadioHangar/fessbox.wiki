@@ -1,5 +1,7 @@
 Events sent from client on GUI action
-
+## Diagnostic events
+* ping
+* noop
 ## Mixer events
 * channelProperty
 ```javascript

@@ -3,3 +3,7 @@
 *  outside url: http://farmradiohangar.github.io/fessbox/materialui/dist/index.html?host_url=thehangar.farmradio.org:51234
 * (September 2016) Chronograf: http://ec2-52-88-152-94.us-west-2.compute.amazonaws.com:8050/dashboards/2?tl=now%28%29%20-%201h
 * (September 2016) The voxbox frontend on resin: https://5c78244027c7a300cc9edc9e5b8bc1944fa0e1a761fa571e7f612a1336af85.resindevice.io
+
+
+Habari Maalum connection: 
+* "ssh -p 32481 192.168.1.127" 

@@ -10,7 +10,7 @@
 * "ssh -p 32481 192.168.1.127" 
 Login: root
 Password: farmradio1919
-* ssh into the hotspot ssh -p 660 192.168.12.1
+* ssh into the hotspot ssh -p 660 @root192.168.12.1
 
 * http://192.168.12.1/?host_url=192.168.12.1:19998
 

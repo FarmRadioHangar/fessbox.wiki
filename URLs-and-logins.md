@@ -5,7 +5,7 @@
 * (September 2016) The voxbox frontend on resin: https://5c78244027c7a300cc9edc9e5b8bc1944fa0e1a761fa571e7f612a1336af85.resindevice.io
 
 
-**Habari Maalum connection: **
+**Habari Maalum connection:**
 * Remote access for the UI: http://192.168.1.127:32482/?host_url=192.168.1.127:32483
 * "ssh -p 32481 192.168.1.127" 
 Login: root
@@ -15,7 +15,7 @@ Password: farmradio1919
 * http://192.168.12.1/?host_url=192.168.12.1:19998
 
 
-**Mambo Jambo***
+**Mambo Jambo**
 * Remote access for the UI: http://192.168.1.127:36802/?host_url=192.168.1.127:36803
 
 

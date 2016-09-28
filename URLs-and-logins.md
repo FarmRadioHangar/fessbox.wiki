@@ -6,10 +6,18 @@
 
 
 **Habari Maalum connection:** 
+* Remote access for the UI: http://192.168.1.127:32482/?host_url=192.168.1.127:32483
 * "ssh -p 32481 192.168.1.127" 
 Login: root
 Password: farmradio1919
+* ssh into the hotspot ssh -p 660 192.168.12.1
 
 * http://192.168.12.1/?host_url=192.168.12.1:19998
-* Hotspot url?
 
+
+**Mambo Jambo***
+* Remote access for the UI: http://192.168.1.127:36802/?host_url=192.168.1.127:36803
+
+
+**Chronograph** 
+* http://ec2-52-88-152-94.us-west-2.compute.amazonaws.com:8050/dashboards?tl=now%28%29%20-%201h

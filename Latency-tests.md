@@ -23,3 +23,4 @@ Might be worth trying some of the tips from here to reduce latency even more: ht
 
 * https://www.amazon.com/Behringer-UCA202-Audio-Interface/dp/B000KW2YEI/ref=sr_1_fkmr0_1?s=musical-instruments&ie=UTF8&qid=1475862549&sr=1-1-fkmr0&keywords=xenyx+202+usb
 * http://www.planetheadset.com/index.php
+* http://lexiconpro.com/en-US/products/alpha

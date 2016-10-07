@@ -6,8 +6,8 @@
 ***
 ## rPi3 (with no docker)
 
-* Presenter -> Caller     = **0.900 ms**
-* Caller    -> Presenter  = **0.600 ms**
+* Presenter -> Caller     = **0.500 ms**
+* Caller    -> Presenter  = **0.650 ms**
 
 ***
 ## rPi3 (with docker and containers)

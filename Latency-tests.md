@@ -29,3 +29,4 @@ http://wiki.linuxaudio.org/wiki/system_configuration#build_your_own_real-time_ke
 * http://lexiconpro.com/en-US/products/alpha
 * https://www.element14.com/community/community/raspberry-pi/raspberry-pi-accessories/cirrus_logic_audio_card?ICID=wolfson-cirruslogic-section
 * https://www.thomann.de/gb/behringer_u_phoria_um2.htm
+* piStudio - really interesting: http://hackaday.com/2016/03/13/a-pi-powered-recording-studio/

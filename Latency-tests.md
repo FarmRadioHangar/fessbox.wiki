@@ -17,4 +17,4 @@
 
 ***
 
-https://github.com/FarmRadioHangar/fessbox/wiki/Latency-tests
+Might be worth trying some of the tips from here to reduce latency even more: http://wiki.linuxaudio.org/wiki/raspberrypi

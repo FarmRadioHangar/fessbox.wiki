@@ -17,7 +17,9 @@
 
 ***
 
-Might be worth trying some of the tips from here to reduce latency even more: http://wiki.linuxaudio.org/wiki/raspberrypi
+Might be worth trying some of the tips from here to reduce latency even more: 
+* http://wiki.linuxaudio.org/wiki/raspberrypi
+* https://www.raspberrypi.org/forums/viewtopic.php?f=38&t=33462
 * Compiling kernel for Realtime audio:
 http://wiki.linuxaudio.org/wiki/system_configuration#build_your_own_real-time_kernel 
 ## Sound cards?

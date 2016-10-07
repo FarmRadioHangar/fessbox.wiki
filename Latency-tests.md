@@ -25,3 +25,4 @@ Might be worth trying some of the tips from here to reduce latency even more: ht
 * http://www.planetheadset.com/index.php
 * http://lexiconpro.com/en-US/products/alpha
 * https://www.element14.com/community/community/raspberry-pi/raspberry-pi-accessories/cirrus_logic_audio_card?ICID=wolfson-cirruslogic-section
+* https://www.thomann.de/gb/behringer_u_phoria_um2.htm

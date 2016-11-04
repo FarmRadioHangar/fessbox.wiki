@@ -171,13 +171,15 @@ String
 * messageTagsAdd
 ```javascript
 {
-    [message_id]: [String]
+    message_ids: [message_ids],
+    tags: [String]
 }
 ```
 * messageTagsRemove
 ```javascript
 {
-    [message_id]: [String]
+    message_ids: [message_ids],
+    tags: [String]
 }
 ```
 * inboxFetch

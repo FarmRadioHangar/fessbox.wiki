@@ -1,0 +1,1 @@
+stuff we are trying on the archlinux rPi3 (aka 192.168.1.7):

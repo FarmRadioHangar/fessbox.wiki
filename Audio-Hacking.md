@@ -8,3 +8,4 @@ bluez5 removed support for the HSP/HFP profiles (telephony headset for TeamSpeak
 https://www.freedesktop.org/wiki/Software/PulseAudio/Notes/6.0/
 https://www.freedesktop.org/wiki/Software/PulseAudio/Documentation/User/Bluetooth/
 Useful: https://www.raspberrypi.org/forums/viewtopic.php?f=29&t=87138&p=752712#p752712
+https://www.raspberrypi.org/forums/viewtopic.php?t=68779

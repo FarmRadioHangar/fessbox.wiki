@@ -171,12 +171,10 @@ String
 * messageFavoriteSet
 ```javascript
     [message_ids]
-}
 ```
 * messageFavoriteUnset
 ```javascript
     [message_ids]
-}
 ```
 * messageTagsAdd
 ```javascript

@@ -1,21 +1,21 @@
 If we want the waveshare CD screen to work with our boxes... this works from a raspbian image:
 
-No need to install any driver if you just want to display without the touchscreen feature, just add the following lines in the config.txt file, it works:
+`No need to install any driver if you just want to display without the touchscreen feature, just add the following lines in the config.txt file, it works:`
 
-# set current over USB to 1.2A
-max_usb_current=1
+`# set current over USB to 1.2A`
+`max_usb_current=1`
 
-# overscan to adjust image position
-overscan_left=0
-overscan_right=0
-overscan_top=0
-overscan_bottom=0
+`# overscan to adjust image position`
+`overscan_left=0`
+`overscan_right=0`
+`overscan_top=0`
+`overscan_bottom=0`
 
-# HDMI config
-hdmi_drive=1
-hdmi_ignore_edid=0xa5000080
-hdmi_group=2
-hdmi_mode=87
+`# HDMI config`
+`hdmi_drive=1`
+`hdmi_ignore_edid=0xa5000080`
+`hdmi_group=2`
+`hdmi_mode=87`
 
-# 1024x600 display
-hdmi_cvt=1024 600 60 3 0 0 0
+`# 1024x600 display`
+`hdmi_cvt=1024 600 60 3 0 0 0`

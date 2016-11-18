@@ -7,8 +7,11 @@ If we want the waveshare CD screen to work with our boxes... this works from a r
 
 `# overscan to adjust image position`
 `overscan_left=0`
+
 `overscan_right=0`
+
 `overscan_top=0`
+
 `overscan_bottom=0`
 
 `# HDMI config`

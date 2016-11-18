@@ -2,18 +2,15 @@ If we want the waveshare CD screen to work with our boxes... this works from a r
 
 from here: https://www.raspberrypi.org/forums/viewtopic.php?f=45&t=122498
 
-`No need to install any driver if you just want to display without the touchscreen feature, just add the following lines in the config.txt file, it works:`
+No need to install any driver if you just want to display without the touchscreen feature, just add the following lines in the config.txt file, it works:
 
 `# set current over USB to 1.2A`
 `max_usb_current=1`
 
 `# overscan to adjust image position`
 `overscan_left=0`
-
 `overscan_right=0`
-
 `overscan_top=0`
-
 `overscan_bottom=0`
 
 `# HDMI config`
@@ -22,5 +19,5 @@ from here: https://www.raspberrypi.org/forums/viewtopic.php?f=45&t=122498
 `hdmi_group=2`
 `hdmi_mode=87`
 
-`# 1024x600 display`
-`hdmi_cvt=1024 600 60 3 0 0 0`
+# 1024x600 display
+hdmi_cvt=1024 600 60 3 0 0 0

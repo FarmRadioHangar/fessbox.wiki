@@ -11,12 +11,13 @@
       muted      : false | true,
       timestamp  : Number,
       autoanswer : null | 'master' | 'ivr' | 'on_hold' | user_id,
-      connection: { // only when type is dongle
+      connection : { // only when type is dongle
                     "rssi": "16, -81 dBm",
                     "mode": "GSM/GPRS",
                     "submode": "EDGE",
                     "provider": "Airtel TZ"
       },
+      error      : String,
       contact    : {
         number   : String,
         name     : String,

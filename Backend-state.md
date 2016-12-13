@@ -39,14 +39,6 @@
   }
 }
 ```
-
-```
-·   ·   ·   ·   rssi: evt.rssi,
-·   ·   ·   ·   mode: evt.mode,
-·   ·   ·   ·   submode: evt.submode,
-·   ·   ·   ·   provider: evt.providername
-
-```
 * users
 ```javascript
 {

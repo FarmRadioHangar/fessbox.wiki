@@ -11,6 +11,12 @@
       muted      : false | true,
       timestamp  : Number,
       autoanswer : null | 'master' | 'ivr' | 'on_hold' | user_id,
+      connection: { // only when type is dongle
+                    "rssi": "16, -81 dBm",
+                    "mode": "GSM/GPRS",
+                    "submode": "EDGE",
+                    "provider": "Airtel TZ"
+      },
       contact    : {
         number   : String,
         name     : String,
@@ -32,6 +38,14 @@
     recording: false | true // should the conference be recorded
   }
 }
+```
+
+```
+·   ·   ·   ·   rssi: evt.rssi,
+·   ·   ·   ·   mode: evt.mode,
+·   ·   ·   ·   submode: evt.submode,
+·   ·   ·   ·   provider: evt.providername
+
 ```
 * users
 ```javascript

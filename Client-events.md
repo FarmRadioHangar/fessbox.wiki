@@ -149,6 +149,11 @@ String
 ```
 ## Message events
 
+* currentBucketUpdate
+```javascript
+bucket_id
+```
+
 * messageSend
 ```javascript
 {
@@ -195,6 +200,10 @@ String
 {
     filter: [String], // by tags
     after_id: message_id | null,
-    count: Number
+    before_id: message_id | null, 
+    count: Number,
+    from: timestamp | null,
+    to: timestamp | null,
+    bucket_ids: Array
 }
 ```

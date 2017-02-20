@@ -53,7 +53,8 @@ Number (1-100)
 ```
 
 * inboxUpdate
-Signals a change in the server message store
+
+>Signals a change in the server message store
 ```javascript
 {
     [message_id]: { // if object is null, delete the message_id
@@ -69,7 +70,8 @@ Signals a change in the server message store
 ```
 
 * inboxMessages
-Response to a client message fetch query
+
+>Response to a client message fetch query
 ```
 ```
 

@@ -207,3 +207,22 @@ bucket_id
     bucket_ids: Array
 }
 ```
+* inboxFetchPage
+```javascript
+{
+    filter: [String], // by tags (...AND)
+    reference_id: message_id | null,
+    page: "before" | "after", 
+    count: Number,
+    bucket_ids: [String] // (...OR)
+}
+```
+* inboxFetchRange
+```javascript
+{
+    filter: [String], // by tags (...AND)
+    from: timestamp | null,
+    to: timestamp | null,
+    bucket_ids: [String] // (...OR)
+}
+```

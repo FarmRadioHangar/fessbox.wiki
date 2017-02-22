@@ -195,16 +195,10 @@ bucket_id
     tags: [String]
 }
 ```
-* inboxFetch
+* inboxFetch (deprecated)
 ```javascript
 {
-    filter: [String], // by tags
-    after_id: message_id | null,
-    before_id: message_id | null, 
     count: Number,
-    from: timestamp | null,
-    to: timestamp | null,
-    bucket_ids: Array
 }
 ```
 * inboxFetchPage

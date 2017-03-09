@@ -52,7 +52,7 @@
 }
 
 ```
-* inbox
+* inbox --deprecated!
 ```javascript
 {
     [message_id]: {
@@ -68,4 +68,8 @@
 * server_time
 ```javascript
 Number (timestamp)
+```
+* server_version
+```javascript
+String
 ```

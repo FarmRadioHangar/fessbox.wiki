@@ -204,7 +204,7 @@ bucket_id
 * inboxFetchPage
 ```javascript
 {
-    filter: [String], // by tags (...AND)
+    tags: [String], // filter by tags (...AND)
     reference_id: message_id | null,
     page: "before" | "after", 
     count: Number,
@@ -214,7 +214,7 @@ bucket_id
 * inboxFetchRange
 ```javascript
 {
-    filter: [String], // by tags (...AND)
+    tags: [String], // filter by tags (...AND)
     from: timestamp | null,
     to: timestamp | null,
     bucket_ids: [String] // (...OR)

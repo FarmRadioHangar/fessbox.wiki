@@ -2,7 +2,31 @@
 ```javascript
 {
   [line_id]: {
-      type       : 'dongle' | 'sip'
+      agents     : [
+        ...
+        {
+          id              : Integer,
+          image           : String | null,
+          email           : String,
+          firstname       : String,
+          lastname        : String,
+          groups          : {
+            [group_id]    : [permission]
+          },
+          mobile          : String,
+          phone           : String,
+          organization_id : Integer,
+        }
+        ...
+      ],
+      type       : 'dongle' | 'sip',
+      id         : String,
+      number     : String,
+      status     : 'free' | 'busy' | 'defunct',
+      type       : 'sip' | 'dongle',
+      label      : String,
+      network    : String | undefined,
+      sms        : String
   }
 
   

@@ -23,7 +23,6 @@
       id         : String,
       number     : String,
       status     : 'free' | 'busy' | 'defunct',
-      type       : 'sip' | 'dongle',
       label      : String,
       network    : String | undefined,
       sms        : String

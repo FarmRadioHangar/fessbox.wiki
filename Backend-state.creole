@@ -86,7 +86,7 @@
 }
 
 ```
-* inbox --deprecated!
+* inbox --**DEPRECATED**!
 ```javascript
 {
     [message_id]: {

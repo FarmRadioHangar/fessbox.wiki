@@ -204,3 +204,30 @@ bucket_id
     bucket_ids: [String] // (...OR)
 }
 ```
+
+## Q&A events
+
+```
+* question:delete
+```javascript
+{
+    [message_id]: null
+}
+```
+* question:favorite
+```javascript
+    [message_ids]
+```
+* question:unfavorite
+```javascript
+    [message_ids]
+```
+* question:fetch
+```javascript
+{
+    tags: [String], // filter by tags (...AND)
+    from: timestamp | null,
+    to: timestamp | null,
+    ids: [String] // (...OR)
+}
+```

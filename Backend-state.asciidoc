@@ -1,3 +1,13 @@
+* lines
+```javascript
+{
+  [line_id]: {
+      type       : 'dongle' | 'sip'
+  }
+
+  
+}
+
 * mixer
 ```javascript
 {

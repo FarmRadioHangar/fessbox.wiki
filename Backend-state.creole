@@ -107,3 +107,12 @@ Number (timestamp)
 ```javascript
 String
 ```
+
+* wazoConfig
+```javascript
+{
+    user    : String,
+    pass    : String,
+    server  : String
+}
+```

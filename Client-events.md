@@ -154,7 +154,7 @@ String
 bucket_id
 ```
 
-* messageSend
+* message:send
 ```javascript
 {
     [temp_id]: { // temp_id is used for referencing potential errors while sending
@@ -167,51 +167,35 @@ bucket_id
     }
 }
 ```
-* messageDelete
+* message:delete
 ```javascript
 {
     [message_id]: null
 }
 ```
-* messageFavoriteSet
+* message:favorite
 ```javascript
     [message_ids]
 ```
-* messageFavoriteUnset
+* message:unfavorite
 ```javascript
     [message_ids]
 ```
-* messageTagsAdd
+* message:tag
 ```javascript
 {
     message_ids: [message_ids],
     tags: [String]
 }
 ```
-* messageTagsRemove
+* message:untag
 ```javascript
 {
     message_ids: [message_ids],
     tags: [String]
 }
 ```
-* inboxFetch (deprecated)
-```javascript
-{
-    count: Number,
-}
-```
-* inboxFetchPage
-```javascript
-{
-    tags: [String], // filter by tags (...AND)
-    reference_id: message_id | null,
-    page: "before" | "after", 
-    count: Number,
-    bucket_ids: [String] // (...OR)
-}
-```
-* inboxFetchRange
+* message:fetch
 ```javascript
 {
     tags: [String], // filter by tags (...AND)

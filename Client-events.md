@@ -154,7 +154,7 @@ String
 bucket_id
 ```
 
-* message:send
+* messages:send
 ```javascript
 {
     [temp_id]: { // temp_id is used for referencing potential errors while sending
@@ -167,35 +167,35 @@ bucket_id
     }
 }
 ```
-* message:delete
+* messages:delete
 ```javascript
 {
     [message_id]: null
 }
 ```
-* message:favorite
+* messages:favorite
 ```javascript
     [message_ids]
 ```
-* message:unfavorite
+* messages:unfavorite
 ```javascript
     [message_ids]
 ```
-* message:tag
+* messages:addTags
 ```javascript
 {
     message_ids: [message_ids],
     tags: [String]
 }
 ```
-* message:untag
+* message:removeTags
 ```javascript
 {
     message_ids: [message_ids],
     tags: [String]
 }
 ```
-* message:fetch
+* messages:fetch
 ```javascript
 {
     tags: [String], // filter by tags (...AND)
@@ -208,21 +208,48 @@ bucket_id
 ## Q&A events
 
 ```
-* question:delete
+* questions:delete
 ```javascript
 {
     [message_id]: null
 }
 ```
-* question:favorite
+* questions:favorite
 ```javascript
     [message_ids]
 ```
-* question:unfavorite
+* questions:unfavorite
 ```javascript
     [message_ids]
 ```
-* question:fetch
+* questions:fetch
+```javascript
+{
+    tags: [String], // filter by tags (...AND)
+    from: timestamp | null,
+    to: timestamp | null,
+    ids: [String] // (...OR)
+}
+```
+
+## Call History events
+
+```
+* calls:delete
+```javascript
+{
+    [message_id]: null
+}
+```
+* calls:favorite
+```javascript
+    [message_ids]
+```
+* calls:unfavorite
+```javascript
+    [message_ids]
+```
+* calls:fetch
 ```javascript
 {
     tags: [String], // filter by tags (...AND)

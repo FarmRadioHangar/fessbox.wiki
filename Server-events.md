@@ -52,7 +52,7 @@ Number (1-100)
 }
 ```
 
-* inboxUpdate
+* messages:update
 
 >Signals a change in the server message store
 
@@ -70,14 +70,58 @@ Number (1-100)
 }
 ```
 
-* inboxMessages
+* messages:list
 
 >Response to a client message fetch query
 
 ```
 ```
 
-* messageSent
+* messages:sent
 ```javascript
 temp_id
+```
+
+* questions:update
+
+>Signals a change in the server questions store
+
+```javascript
+{
+    [question_id]: { // if object is null, delete the question_id
+        id: question_id,
+        title: String,
+        subscriber_phone: String,
+        articles_count: Number,
+        favorite: '1' | '0',
+        state_id: Number,
+        tags: [String],
+        articles: [Object],
+        closed_at: String
+    }
+}
+```
+
+* questions:list
+
+>Response to a client message fetch query
+
+```
+```
+
+
+* questions:update
+
+>Signals a change in the server call history store
+
+```javascript
+{
+    [call_id]: { // if object is null, delete the call_id
+        filename: String,
+        id: String,
+        name: String,
+        number: String,
+        timestamp: String
+    }
+}
 ```
